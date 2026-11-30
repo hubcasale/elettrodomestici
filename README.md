@@ -1,5 +1,16 @@
 # Elettrodomestici
 
+> [!IMPORTANT]
+> **Repository archiviato.** Elettrodomestici ora è il modulo **Elettrodomestici** di **[Home Hubcasale](https://github.com/hubcasale/home-hubcasale)**: stessa scheda `custom:elettrodomestici-card`, stessi eventi (`elettrodomestici_ciclo_terminato`, `elettrodomestici_avviso`, `elettrodomestici_umidostato`).
+> Per passare: installa Home Hubcasale lasciando installato Elettrodomestici e accendi il modulo **Elettrodomestici**. Il trasloco è automatico e porta con sé:
+> - le entità, con gli stessi `entity_id` e quindi con lo storico;
+> - i dispositivi, con le loro aree;
+> - impostazioni, cicli e statistiche.
+>
+> Poi riavvia, elimina la voce *Elettrodomestici* e rimuovila da HACS. [Guida del modulo](https://github.com/hubcasale/home-hubcasale/blob/main/docs/moduli/elettrodomestici.md).
+>
+> *Archived: now the Elettrodomestici module of Home Hubcasale, with automatic migration.*
+
 Integrazione per Home Assistant (HACS) e scheda Lovelace per **lavatrice, lavastoviglie, asciugatrice, forno, frigorifero, microonde** per il **robot aspirapolvere** e per l'**umidostato** del bagno (accende e spegne un ventilatore in base all'umidità).
 L'elettrodomestico non va acceso né spento da Home Assistant: la presa intelligente serve **solo a misurare la potenza**.
 
